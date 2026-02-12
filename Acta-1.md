@@ -25,6 +25,7 @@ Observar el módulo de Rust y entender su funcionamiento para poder explicarlo a
 
 ### Daniel
 Observar el contenido del programa de React y Node.js. Preparar una breve explicación para los compañeros del funcionamiento de dichos módulos y lenguajes, también como interaccionan entre ellos. 
+[Issue creada que incluye la descripcion](https://github.com/Arquisoft/yovi_es5a/issues/2)
 
 ### Dario Formoso (Remoto)
 Vistazo general a los lenguajes empleados en el 		proyecto y los módulos.
