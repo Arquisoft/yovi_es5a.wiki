@@ -10,25 +10,25 @@ No se han tomado decisiones de impacto para el proyecto al habernos dedicado pri
 
 # Tareas
 
-##  Analizar la estructura general del proyecto y hacer un esquema para uso interno sobre la comunicacion entre las distintas partes 
+###  Analizar la estructura general del proyecto y hacer un esquema para uso interno sobre la comunicacion entre las distintas partes 
 Asignada a Hugo
 
 
 
 
-## Investigar el sistema de archivos de documentación
+### Investigar el sistema de archivos de documentación
 Asignada a Darío
 
 
 
 
-## Analizar las distintas opciones para BD en cuanto a lenguajes y servidores, para tomar una decisión en la siguiente reunión
+### Analizar las distintas opciones para BD en cuanto a lenguajes y servidores, para tomar una decisión en la siguiente reunión
 Asignada a Pablo
 
 
 
 
-## Realizar una primera versión de la lista de requisitos funcionales y no funcionales
+### Realizar una primera versión de la lista de requisitos funcionales y no funcionales
 Asignada a Daniel
 
 
