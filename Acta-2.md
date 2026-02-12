@@ -9,17 +9,27 @@ Fecha 05-02-2026
 No se han tomado decisiones de impacto para el proyecto al habernos dedicado principalmente a la obtención de información general la semana anterior
 
 # Tareas
-## Analizar la estructura general del proyecto y hacer un esquema para uso interno sobre la comunicacion entre las distintas partes 
-Hugo
+
+##  Analizar la estructura general del proyecto y hacer un esquema para uso interno sobre la comunicacion entre las distintas partes 
+Asignada a Hugo
+
+
+
 
 ## Investigar el sistema de archivos de documentación
-Dario
+Asignada a Darío
+
+
+
 
 ## Analizar las distintas opciones para BD en cuanto a lenguajes y servidores, para tomar una decisión en la siguiente reunión
-Pablo
+Asignada a Pablo
+
+
+
 
 ## Realizar una primera versión de la lista de requisitos funcionales y no funcionales
-Daniel
+Asignada a Daniel
 
 
 
