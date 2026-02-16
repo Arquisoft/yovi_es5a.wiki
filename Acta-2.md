@@ -29,8 +29,7 @@ Asignada a Pablo
 
 
 ### Realizar una primera versión de la lista de requisitos funcionales y no funcionales
-Asignada a Daniel
-Enlace a la [issue ](https://github.com/Arquisoft/yovi_es5a/issues/7#issue-3949004970)
+Asignada a Daniel. Enlace a la [issue](https://github.com/Arquisoft/yovi_es5a/issues/7#issue-3949004970)
 
 
 
