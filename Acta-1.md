@@ -21,7 +21,7 @@ Fecha: 29-01-2026
 Observar las funcionalidades que contiene GitHub para poder explicarlas al resto del grupo. Entender la arquitectura Arc42.
 
 ### Pablo
-Observar el módulo de Rust y entender su funcionamiento para poder explicarlo a los compañeros. Investigación acerca del lenguaje.
+Observar el módulo de Rust y entender su funcionamiento para poder explicarlo a los compañeros. Investigación acerca del lenguaje. [Issue creada](https://github.com/Arquisoft/yovi_es5a/issues/1)
 
 ### Daniel
 Observar el contenido del programa de React y Node.js. Preparar una breve explicación para los compañeros del funcionamiento de dichos módulos y lenguajes, también como interaccionan entre ellos. 
