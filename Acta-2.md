@@ -11,7 +11,7 @@ No se han tomado decisiones de impacto para el proyecto al habernos dedicado pri
 # Tareas
 
 ###  Analizar la estructura general del proyecto y hacer un esquema para uso interno sobre la comunicacion entre las distintas partes 
-Asignada a Hugo [API](https://github.com/Arquisoft/yovi_es5a/issues/4)
+Asignada a Hugo [Issue](https://github.com/Arquisoft/yovi_es5a/issues/4)
 
 
 
