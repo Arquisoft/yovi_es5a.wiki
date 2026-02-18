@@ -23,7 +23,7 @@ Asignada a Darío
 
 
 ### Analizar las distintas opciones para BD en cuanto a lenguajes y servidores, para tomar una decisión en la siguiente reunión
-Asignada a Pablo
+Asignada a Pablo. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/14)
 
 
 
