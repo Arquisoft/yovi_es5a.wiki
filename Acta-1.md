@@ -19,6 +19,7 @@ Fecha: 29-01-2026
 
 ### Hugo
 Observar las funcionalidades que contiene GitHub para poder explicarlas al resto del grupo. Entender la arquitectura Arc42.
+[Arc42](https://github.com/Arquisoft/yovi_es5a/issues/3)
 
 ### Pablo
 Observar el módulo de Rust y entender su funcionamiento para poder explicarlo a los compañeros. Investigación acerca del lenguaje. [Issue creada](https://github.com/Arquisoft/yovi_es5a/issues/1)
