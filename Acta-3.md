@@ -38,4 +38,4 @@ Realizar la versión inicial de la documentación correspondientes a la introduc
 
 Realizar la versión inicial de la documentación correspondiente a la vista de ejecución (punto 6) y conectar la aplicación (front y back) con el módulo Rust.
 
-[Conexión del módulo de juego](https://github.com/Arquisoft/yovi_es5a/issues/5)
+[Conexión del módulo de juego](https://github.com/Arquisoft/yovi_es5a/issues/5)[Vista de Ejecución](https://github.com/Arquisoft/yovi_es5a/issues/15)
