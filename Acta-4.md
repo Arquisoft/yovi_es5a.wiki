@@ -25,7 +25,7 @@ Hemos decidido que usaremos azure para alojar nuestra base de datos, la máquina
 Configurar las APIs necesarias para conectar el backend con el motor del juego en Rust.
 
 ### Pablo
-Realizar la base de datos y conectar el proyecto con la base de datos. Todo esto en local.
+Realizar la base de datos y conectar el proyecto con la base de datos. Todo esto en local. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/22)
 
 ### Daniel
 Realizar el prototipo funcional del tablero del juego
