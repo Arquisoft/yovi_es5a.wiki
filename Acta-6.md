@@ -13,7 +13,7 @@ Enviar la casilla seleccionada dentro del body en un parámetro aparte en la pet
 Por ahora no controlaremos que los usuarios sean repetidos.
 Los campos que habrá de momento en la base de datos, así como una fórmula de puntuación.
 # Tareas
-###Todos
+### Todos
 Comprobar y corregir la documentación.
 ### Hugo
 Hacer pruebas del módulo de Rust.
