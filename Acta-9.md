@@ -16,8 +16,8 @@ Fecha: 26-01-2026
 
 # Tareas
 ### Todos
-Ampliar el test coverage a partir de la funcionalidad.
-Completar la documentación.
+* Ampliar el test coverage a partir de la funcionalidad.
+* Completar la documentación.
 
 ### Hugo
 Acabar el bot díficil de la aplicación (Algoritmo minimax).
