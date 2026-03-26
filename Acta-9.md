@@ -11,13 +11,13 @@ Fecha: 26-01-2026
 * Dario Formoso Vijande
 
 # Decisiones
-* Las contraseñas se almacenarán en la base de datos como un hash salteado.  
+* Las contraseñas se almacenarán en la base de datos como un hash salteado.
 * Se utilizarán endpoints privados para servir y manejar las puntuaciones a nuestra aplicación y endpoints públicos para servicios externos.
 
 # Tareas
 ### Todos
-* Ampliar el test coverage a partir de la funcionalidad.
-* Completar la documentación.
+Ampliar el test coverage a partir de la funcionalidad.
+Completar la documentación.
 
 ### Hugo
 Acabar el bot díficil de la aplicación (Algoritmo minimax).
