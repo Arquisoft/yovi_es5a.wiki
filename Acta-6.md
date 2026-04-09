@@ -18,11 +18,18 @@ Comprobar y corregir la documentación.
 ### Hugo
 Hacer pruebas del módulo de Rust.
 
+
 ### Pablo
 Hacer pruebas de la base de datos y terminar el endpoint de Node.
+
+[Issue](https://github.com/Arquisoft/yovi_es5a/issues/27)
+
 
 ### Daniel
 Conectar el front-end con el endpoint de rust, de Node y asegurar que los modos de juego funcionan correctamente.
 
+
 ### Dario
 Hacer las pruebas del front-end.
+
+[Issue](https://github.com/Arquisoft/yovi_es5a/issues/29)
