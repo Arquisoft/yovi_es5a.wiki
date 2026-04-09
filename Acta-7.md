@@ -33,4 +33,4 @@ Hacer la pagina que muestra la clasificación del front-end.
 ### Dario
 Conectar el bot de rust con el front-end y corregir los bugs actuales del juego. 
 
-[Issue] (https://github.com/Arquisoft/yovi_es5a/issues/50)
+[Issue](https://github.com/Arquisoft/yovi_es5a/issues/50)
