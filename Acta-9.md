@@ -20,24 +20,24 @@ Ampliar el test coverage a partir de la funcionalidad.
 Completar la documentación.
 
 ### Hugo
-Acabar el bot díficil de la aplicación (Algoritmo minimax).
-Realizar pruebas de aceptación.
-Realizar pruebas en el modulo de rust
-Completar Documentacion del proyecto
+Acabar el bot díficil de la aplicación. [Issue] (https://github.com/Arquisoft/yovi_es5a/issues/73)
+Realizar pruebas de aceptación. [Issue] (https://github.com/Arquisoft/yovi_es5a/issues/94)
+Realizar pruebas en el modulo de rust. [Issue1] (https://github.com/Arquisoft/yovi_es5a/issues/85) [Issue2] (https://github.com/Arquisoft/yovi_es5a/issues/86)
+Completar Documentacion del proyecto. [Issue] (https://github.com/Arquisoft/yovi_es5a/issues/99)
 
 ### Pablo
-Realizar los metódos necesarios para realizar el login correcto.
-Continuar creación de la API pública.
-Correciones varias en diferentes tests.
-Correcion en leaderboard
+Realizar los metódos necesarios para realizar el login correcto. [Issue] (https://github.com/Arquisoft/yovi_es5a/issues/44)
+Continuar creación de la API pública. [Issue] (https://github.com/Arquisoft/yovi_es5a/issues/66)
+Correciones varias en diferentes tests. [Issue] (https://github.com/Arquisoft/yovi_es5a/issues/105)
+Correcion en leaderboard. [Issue] (https://github.com/Arquisoft/yovi_es5a/issues/104)
 
 ### Daniel
-Crear la parte del front-end del login.
+Crear la parte del front-end del login. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/44)
 Cubrir el 80% del codigo hecho hasta antes de esta semana. 
-Cubrir los puntos 8, 9, 11 y 12 de la documentacion.
+Cubrir los puntos 8, 9, 11 y 12 de la documentacion. [Issue] (https://github.com/Arquisoft/yovi_es5a/issues/98)
 
 ### Dario
 Comprobación todos las pruebas del proyecto.
-Corregir funcionalidad de sugerencia.
-Correcion detalles en diferentes partes del modulo.
-Subir el test coverage de la parte del front end
+Corregir funcionalidad de sugerencia. [Issue] (https://github.com/Arquisoft/yovi_es5a/issues/80)
+Correcion detalles en diferentes partes del modulo. [Issue] (https://github.com/Arquisoft/yovi_es5a/issues/77)
+Subir el test coverage de la parte del front end. [Issue] (https://github.com/Arquisoft/yovi_es5a/issues/95)
