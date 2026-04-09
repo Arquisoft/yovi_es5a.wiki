@@ -22,13 +22,13 @@ Hemos decidido que usaremos azure para alojar nuestra base de datos, la máquina
 # Tareas
 
 ### Hugo
-Configurar las APIs necesarias para conectar el backend con el motor del juego en Rust.
+Configurar las APIs necesarias para conectar el frontend con el motor del juego en Rust. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/24)
 
 ### Pablo
 Realizar la base de datos y conectar el proyecto con la base de datos. Todo esto en local. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/22)
 
 ### Daniel
-Realizar el prototipo funcional del tablero del juego
+Realizar el prototipo funcional del tablero del juego. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/42)
 
 ### Dario
-Realizar los primeros menus ademas de pequeñas modificaciones en la parte de frontend
+Realizar los primeros menus ademas de pequeñas modificaciones en la parte de frontend. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/21)
