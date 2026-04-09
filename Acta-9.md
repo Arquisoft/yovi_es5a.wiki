@@ -20,13 +20,13 @@ Ampliar el test coverage a partir de la funcionalidad.
 Completar la documentación.
 
 ### Hugo
-Acabar el bot díficil de la aplicación. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/73)
+Colaborar en la implementación del bot díficil de la aplicación. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/73)
  
 Realizar pruebas de aceptación. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/94)
 
 Realizar pruebas en el modulo de rust. [Issue1](https://github.com/Arquisoft/yovi_es5a/issues/85) [Issue2](https://github.com/Arquisoft/yovi_es5a/issues/86)
 
-Completar Documentacion del proyecto. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/99)
+Completar documentacion del proyecto. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/99)
 
 ### Pablo
 Realizar los metódos necesarios para realizar el login correcto. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/44)
