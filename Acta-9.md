@@ -51,3 +51,5 @@ Corregir funcionalidad de sugerencia. [Issue](https://github.com/Arquisoft/yovi_
 Correcion detalles en diferentes partes del modulo. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/77)
 
 Subir el test coverage de la parte del front end. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/95)
+
+Colaborar con las implementaciones de los bots. [Issue](https://github.com/Arquisoft/yovi_es5a/issues/56)
