@@ -18,28 +18,28 @@ Se ha decidido la lista de posibles mejoras que se podrían implementar. Algunas
 
 # Tareas
 ### Pablo
-Internacionalización 
+* Internacionalización 
 
 ### Darío
-Monitorización básica
-Mejorar el rendimiento del bot difícil
-(opcional) Cachear la sugerencia al acabar el turno de otro jugador 
+* Monitorización básica
+* Mejorar el rendimiento del bot difícil
+* (opcional) Cachear la sugerencia al acabar el turno de otro jugador 
 
 ### Hugo
-Test de carga
-Mejora de los test de aceptación (que incluya juego)
+* Test de carga
+* Mejora de los test de aceptación (que incluya juego)
 
 ### Dani
-Crear una ayuda al usuario
-(opcional) Maquetado de la aplicación (mediante figma)
-(opcional) Crear un dashboard de jugador y mejorar estadísticas 
+* Crear una ayuda al usuario
+* (opcional) Maquetado de la aplicación (mediante figma)
+* (opcional) Crear un dashboard de jugador y mejorar estadísticas 
 
 
 ### Generales/sin asignar 
-Revision de la documentación
-pruebas de accesibilidad 
-mejorar el deploy para que los archivos se descarguen 
-(opcional) ajustar la interfaz a móviles 
-(muy opcional) Modo de juego express con limite de tiempo por jugada (si se hace un movimiento, el sistema decide un movimiento random) 
-(muy opcional) WhY not: El primer jugador que conecte los tres lados del tablero pierde. (En principio solo JvsJ) 
+* Revision de la documentación
+* pruebas de accesibilidad 
+* mejorar el deploy para que los archivos se descarguen 
+* (opcional) ajustar la interfaz a móviles 
+* (muy opcional) Modo de juego express con limite de tiempo por jugada (si se hace un movimiento, el sistema decide un movimiento random) 
+* (muy opcional) WhY not: El primer jugador que conecte los tres lados del tablero pierde. (En principio solo JvsJ) 
 
