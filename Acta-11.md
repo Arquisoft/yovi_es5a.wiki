@@ -13,7 +13,7 @@ Fecha: 16-04-2026
 
 # Decisiones tomadas:
 
-Se ha decidido la lista de posibles mejoras que se podrían implementar. Algunas son opcionales (se incluirán en función del tiempo que tengamos para hacerlas) mientras que otras son obligatorias. Están ya asignadas en la lista de tareas. No son para esta semana, sino hasta el fin del proyecto
+Se ha decidido la lista de posibles mejoras que se podrían implementar. Algunas son opcionales (se incluirán en función del tiempo que tengamos para hacerlas) mientras que otras son obligatorias. Están ya asignadas en la lista de tareas. Por tanto la lista de tareas no son para esta semana, sino hasta el fin del proyecto.
 
 
 # Tareas
