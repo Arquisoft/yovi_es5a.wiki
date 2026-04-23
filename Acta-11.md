@@ -1,0 +1,45 @@
+Fecha: 16-04-2026
+
+# Presentes
+
+* Daniel Valle Álvarez 
+
+* Pablo Polledo Blanco 
+
+* Hugo Suárez Palicio
+
+* Dario Formoso Vijande
+
+
+# Decisiones tomadas:
+
+Se ha decidido la lista de posibles mejoras que se podrían implementar. Algunas son opcionales (se incluirán en función del tiempo que tengamos para hacerlas) mientras que otras son obligatorias. Están ya asignadas en la lista de tareas. No son para esta semana, sino hasta el fin del proyecto
+
+
+# Tareas
+### Pablo
+Internacionalización 
+
+### Darío
+Monitorización básica
+Mejorar el rendimiento del bot difícil
+(opcional) Cachear la sugerencia al acabar el turno de otro jugador 
+
+### Hugo
+Test de carga
+Mejora de los test de aceptación (que incluya juego)
+
+### Dani
+Crear una ayuda al usuario
+(opcional) Maquetado de la aplicación (mediante figma)
+(opcional) Crear un dashboard de jugador y mejorar estadísticas 
+
+
+### Generales/sin asignar 
+Revision de la documentación
+pruebas de accesibilidad 
+mejorar el deploy para que los archivos se descarguen 
+(opcional) ajustar la interfaz a móviles 
+(muy opcional) Modo de juego express con limite de tiempo por jugada (si se hace un movimiento, el sistema decide un movimiento random) 
+(muy opcional) WhY not: El primer jugador que conecte los tres lados del tablero pierde. (En principio solo JvsJ) 
+
