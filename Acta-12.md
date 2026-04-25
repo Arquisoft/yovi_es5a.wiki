@@ -8,6 +8,9 @@ Fecha: 23-04-2026
 
 * Dario Formoso Vijande
 
+# Remoto
+* Pablo Polledo Blanco
+
 # Tareas
 ### Todos
 * Mejorar la documentación, para hacerla estándar.
