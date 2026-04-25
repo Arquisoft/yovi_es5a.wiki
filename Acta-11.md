@@ -18,7 +18,9 @@ Se ha decidido la lista de posibles mejoras que se podrían implementar. Algunas
 
 # Tareas
 ### Pablo
-* Internacionalización 
+* Internacionalización
+* Completar los test del front end y del modulo users
+* Añadir la funcionalidad en el front end para permitir cambiar de idioma
 
 ### Darío
 * Monitorización básica
