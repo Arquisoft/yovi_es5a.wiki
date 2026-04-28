@@ -80,7 +80,7 @@ Viendo como se desempeñen en las tareas, podremos decidir si hay algo que sea n
 
 # Conclusiones del diseño.
 
-* ** Puntuaciones y Ayuda**: Los botones son perfectamente visibles, pero al estar fuera del contenedor principal (el cuadro blanco), sufren de una ligera ceguera de banner. El usuario los encuentra, pero después de escanear el centro.
+* **Puntuaciones y Ayuda**: Los botones son perfectamente visibles, pero al estar fuera del contenedor principal (el cuadro blanco), sufren de una ligera ceguera de banner. El usuario los encuentra, pero después de escanear el centro.
 * **Claridad del Juego**: El botón de "Ayuda" es clave. La prueba demuestra que los usuarios sin guía previa terminan recurriendo a él tarde o temprano para entender la condición de victoria de la "Y".
 * **Configuración**: El formulario es limpio y directo. No hubo errores de "no sé qué hacer ahora", lo cual es un éxito de usabilidad para la pantalla de configuración.
 
