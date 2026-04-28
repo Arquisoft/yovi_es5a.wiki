@@ -9,6 +9,10 @@ A uno de los 5 usuarios se le ha comentado por encima el uso de la aplicación y
 A los otros 4 no se les ha explicado nada para ver como se manejan usando la aplicación.
 A ningún usuario se le comentará nada más, aunque tengan dudas mientras su prueba.
 
+
+***
+
+
 #Pruebas
 
 Para realizar las pruebas hemos estructurado diferentes tareas para ver como se desempeñan en cada una.
@@ -25,8 +29,13 @@ Para realizar las pruebas hemos estructurado diferentes tareas para ver como se 
 Con estas tareas creemos que estamos comprobando toda la funcionalidad principal que nuestra aplicación puede llegar a ofrecer a los usuarios.
 Viendo como se desempeñen en las tareas, podremos decidir si hay algo que sea necesario cambiar.
 
+
+***
+
+
 # Tabla de Tareas por Usuario.
 > Se mide si la ejecución fue inmediata o si hubo un "delay" de escaneo visual.
+
 | Tarea | Usuario 1 | Usuario 2 | Usuario 3 | Usuario 4 | Usuario 5 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Registrarse / Iniciar Sesión** | Rápido | Rápido | Rápido | Rápido | Rápido |
@@ -37,6 +46,10 @@ Viendo como se desempeñen en las tareas, podremos decidir si hay algo que sea n
 | **Ver historial ajeno** | Inmediato | Inmediato | Inmediato | Inmediato | Inmediato |
 
 > Lento*: No llegó a ser un problema importante pero si creemos que es necesario indicar que se tardo significativamente mas que el resto
+
+
+***
+
 
 #Observaciones durante las pruebas.
 
@@ -62,9 +75,12 @@ Viendo como se desempeñen en las tareas, podremos decidir si hay algo que sea n
 * Al igual que el usuario 3, tuvo dudas durante la ejecución de la partida, hasta que no pulso el botón de “**Ayuda**”, no acabo de entender que estaba haciendo.
 
 
-* Conclusiones del diseño.
+***
 
-*** Puntuaciones y Ayuda**: Los botones son perfectamente visibles, pero al estar fuera del contenedor principal (el cuadro blanco), sufren de una ligera ceguera de banner. El usuario los encuentra, pero después de escanear el centro.
+
+# Conclusiones del diseño.
+
+* ** Puntuaciones y Ayuda**: Los botones son perfectamente visibles, pero al estar fuera del contenedor principal (el cuadro blanco), sufren de una ligera ceguera de banner. El usuario los encuentra, pero después de escanear el centro.
 * **Claridad del Juego**: El botón de "Ayuda" es clave. La prueba demuestra que los usuarios sin guía previa terminan recurriendo a él tarde o temprano para entender la condición de victoria de la "Y".
 * **Configuración**: El formulario es limpio y directo. No hubo errores de "no sé qué hacer ahora", lo cual es un éxito de usabilidad para la pantalla de configuración.
 
