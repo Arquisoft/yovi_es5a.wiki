@@ -26,6 +26,7 @@ Con estas tareas creemos que estamos comprobando toda la funcionalidad principal
 Viendo como se desempeñen en las tareas, podremos decidir si hay algo que sea necesario cambiar.
 
 # Tabla de Tareas por Usuario.
+> Se mide si la ejecución fue inmediata o si hubo un "delay" de escaneo visual.
 | Tarea | Usuario 1 | Usuario 2 | Usuario 3 | Usuario 4 | Usuario 5 |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Registrarse / Iniciar Sesión** | Rápido | Rápido | Rápido | Rápido | Rápido |
@@ -34,6 +35,8 @@ Viendo como se desempeñen en las tareas, podremos decidir si hay algo que sea n
 | **Ganar / Perder partida** | Fluido | Fluido | Duda | Fluido | Duda |
 | **Ver su historial (Puntuaciones)** | Inmediato | Lento* | Lento* | Inmediato | Inmediato |
 | **Ver historial ajeno** | Inmediato | Inmediato | Inmediato | Inmediato | Inmediato |
+
+> Lento*: No llegó a ser un problema importante pero si creemos que es necesario indicar que se tardo significativamente mas que el resto
 
 #Observaciones durante las pruebas.
 
