@@ -51,7 +51,7 @@ Viendo como se desempeñen en las tareas, podremos decidir si hay algo que sea n
 ***
 
 
-#Observaciones durante las pruebas.
+# Observaciones durante las pruebas.
 
 ### Usuario 1
 > Este es el usuario al cual ya le hemos dado información previa.
