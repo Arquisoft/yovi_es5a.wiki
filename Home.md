@@ -1,4 +1,4 @@
-Welcome to the yovi_es5a wiki!
+Bienvenidos a yovi_es5a wiki!
 
 En este proyecto hemos realizado una aplicación para la asignatura Arquitectura del Software del Grado Ingeniería Informática del Software de la Universidad de Oviedo.
 El proyecto consiste en el juego "Y".
