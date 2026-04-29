@@ -21,3 +21,5 @@ Documentation:  [Yovi_es5a_Documentation](https://arquisoft.github.io/yovi_es5a/
 [![Release — Test, Build, Publish, Deploy](https://github.com/arquisoft/yovi_es5a/actions/workflows/release-deploy.yml/badge.svg)](https://github.com/arquisoft/yovi_es5a/actions/workflows/release-deploy.yml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=Arquisoft_yovi_es5a&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Arquisoft_yovi_es5a)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=Arquisoft_yovi_es5a&metric=coverage)](https://sonarcloud.io/summary/new_code?id=Arquisoft_yovi_es5a)
+
+![Foto coverage](<img width="1762" height="412" alt="image" src="https://github.com/user-attachments/assets/e723edd1-51ee-4ad3-b559-d1d257afda5a" />)
