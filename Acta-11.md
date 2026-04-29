@@ -18,8 +18,8 @@ Se ha decidido la lista de posibles mejoras que se podrían implementar. Algunas
 
 # Tareas
 ### Pablo
-* Internacionalización
-* Completar los test del front end y del modulo users
+* Internacionalización [issue](https://github.com/Arquisoft/yovi_es5a/issues/117)
+* Completar los test del front end y del modulo users [Test](https://github.com/Arquisoft/yovi_es5a/issues/129)
 * Añadir la funcionalidad en el front end para permitir cambiar de idioma
 
 ### Darío
