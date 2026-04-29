@@ -21,6 +21,7 @@ Se ha decidido la lista de posibles mejoras que se podrían implementar. Algunas
 * Internacionalización [issue](https://github.com/Arquisoft/yovi_es5a/issues/117)
 * Completar los test del front end y del modulo users [Test](https://github.com/Arquisoft/yovi_es5a/issues/129)
 * Añadir la funcionalidad en el front end para permitir cambiar de idioma
+* Pruebas de usabilidad [issue](https://github.com/Arquisoft/yovi_es5a/issues/133)
 
 ### Darío
 * Monitorización básica
@@ -39,7 +40,6 @@ Se ha decidido la lista de posibles mejoras que se podrían implementar. Algunas
 
 ### Generales/sin asignar 
 * Revision de la documentación
-* pruebas de usabilidad
 * mejorar el deploy para que los archivos se descarguen 
 * (opcional) ajustar la interfaz a móviles 
 * (muy opcional) Modo de juego express con limite de tiempo por jugada (si se hace un movimiento, el sistema decide un movimiento random) 
