@@ -2,6 +2,8 @@
 Aceptada ✅
 
 
+***
+
 
 # Explicación
 Base de datos escogida.
