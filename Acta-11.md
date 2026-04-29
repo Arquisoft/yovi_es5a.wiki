@@ -39,7 +39,7 @@ Se ha decidido la lista de posibles mejoras que se podrían implementar. Algunas
 
 ### Generales/sin asignar 
 * Revision de la documentación
-* pruebas de accesibilidad 
+* pruebas de usabilidad
 * mejorar el deploy para que los archivos se descarguen 
 * (opcional) ajustar la interfaz a móviles 
 * (muy opcional) Modo de juego express con limite de tiempo por jugada (si se hace un movimiento, el sistema decide un movimiento random) 
