@@ -24,8 +24,8 @@ Se ha decidido la lista de posibles mejoras que se podrían implementar. Algunas
 * Pruebas de usabilidad [issue](https://github.com/Arquisoft/yovi_es5a/issues/133)
 
 ### Darío
-* Monitorización básica
-* Mejorar el rendimiento del bot difícil
+* Monitorización básica [issue](https://github.com/Arquisoft/yovi_es5a/issues/118)
+* Mejorar el rendimiento del bot difícil [issue](https://github.com/Arquisoft/yovi_es5a/issues/132)
 * (opcional) Cachear la sugerencia al acabar el turno de otro jugador 
 
 ### Hugo
