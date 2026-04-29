@@ -42,7 +42,7 @@ Estas son las métricas del último deploy realizado, V.5.0.0
 
 # Imágenes de interés acerca de Sonar
 
-<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/8d8ed2c3-9bb9-478f-ab28-17d04b064916" />
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/b774b048-0fd0-4f4d-9388-1b0ec6c31e42" />
 
 > Foto del coverage del proyecto actual.
 
@@ -50,7 +50,7 @@ Estas son las métricas del último deploy realizado, V.5.0.0
 
 > Foto del coverage del security actual.
 
-<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/0895f22a-79a4-49d8-9fed-cd620816bc60" />
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/9366777a-50fe-4735-864b-0c04f337c990" />
 
 > Foto del Reliability y del Maintainability snapshot.
 
