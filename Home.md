@@ -18,7 +18,7 @@ El proyecto consiste en el juego "Y".
 ***
 
 
-# Enlaces de Interes
+# Enlaces de Interés
 
 WebApp:  [Yovi_es5a WebApp](http://158.158.8.82/)
 
@@ -28,7 +28,7 @@ Documentation:  [Yovi_es5a_Documentation](https://arquisoft.github.io/yovi_es5a/
 ***
 
 
-# Analisis del proyecto
+# Análisis del proyecto
 [![Release — Test, Build, Publish, Deploy](https://github.com/arquisoft/yovi_es5a/actions/workflows/release-deploy.yml/badge.svg)](https://github.com/arquisoft/yovi_es5a/actions/workflows/release-deploy.yml)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=Arquisoft_yovi_es5a&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Arquisoft_yovi_es5a)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=Arquisoft_yovi_es5a&metric=coverage)](https://sonarcloud.io/summary/new_code?id=Arquisoft_yovi_es5a)
