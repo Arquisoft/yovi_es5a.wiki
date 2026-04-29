@@ -22,4 +22,19 @@ Documentation:  [Yovi_es5a_Documentation](https://arquisoft.github.io/yovi_es5a/
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=Arquisoft_yovi_es5a&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Arquisoft_yovi_es5a)
 [![Coverage](https://sonarcloud.io/api/project_badges/measure?project=Arquisoft_yovi_es5a&metric=coverage)](https://sonarcloud.io/summary/new_code?id=Arquisoft_yovi_es5a)
 
-![Foto coverage](<img width="1762" height="412" alt="image" src="https://github.com/user-attachments/assets/e723edd1-51ee-4ad3-b559-d1d257afda5a" />)
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/8d8ed2c3-9bb9-478f-ab28-17d04b064916" />
+
+Foto del coverage del proyecto actual.
+
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/f76b2f71-f9a9-4e00-bee3-c9aeb985622e" />
+
+Foto del coverage del security actual.
+
+<img width="1000" height="600" alt="image" src="https://github.com/user-attachments/assets/0895f22a-79a4-49d8-9fed-cd620816bc60" />
+
+Foto del Reliability y del Maintainability snapshot.
+
+
+
+
+
